@@ -1,0 +1,51 @@
+name: w_time
+description: Application mobile de pointage ERP
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  intl: ^0.18.1
+  uuid: ^4.1.0
+  sqflite: ^2.3.0
+  csv: ^5.0.0
+  path_provider: ^2.0.0
+  shared_preferences: ^2.2.2
+  path: ^1.9.0
+  google_fonts: ^4.0.3
+  collection: ^1.17.0
+  font_awesome_flutter: ^10.7.0
+  image_picker: ^1.0.4
+  open_file: ^3.3.0 # Pour ouvrir les fichiers PDF
+  flutter_local_notifications: ^17.0.0
+  syncfusion_flutter_xlsio: ^24.1.44  # Pour exporter en Excel/CSV
+  cupertino_icons: ^1.0.6
+  pdf: ^3.10.4
+  printing: ^5.12.2
+  network_info_plus: ^6.1.4
+
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+  assets:
+    - assets/logo.png
+    - assets/robo.png
+flutter_launcher_icons:
+  android: "launcher"
+  ios: true
+  image_path: "assets/logo.png"
+
